@@ -1,0 +1,5 @@
+/__pycache__/
+/npm-cache/
+/flink-*-src.tgz
+/flink-dashboard-npm-vendor-*.tar
+/flink-dashboard-npm-vendor-*.tar.sha256
